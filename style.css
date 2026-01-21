@@ -1,0 +1,86 @@
+* {
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    padding-top: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.supper {
+    width: 95%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: lightgreen; */
+    height: 90%;
+    width: 100%;
+    padding: 5px;
+}
+
+.chard {
+    display: flex;
+    margin: 5px;
+    height: 94px;
+    width: 100%;
+    /* background-color: rgb(240, 180, 180); */
+    border-radius: 10px;
+}
+
+.chard:hover {
+    cursor: pointer;
+    background-color: rgba(156, 152, 152, 0.173);
+}
+
+.thamnel {
+    /* background-color: blueviolet; */
+    position: relative;
+}
+
+.thamnel .img {
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.thamnel .time {
+    border-radius: 4px;
+    position: absolute;
+    top: 73px;
+    right: 21px;
+    background-color: rgba(0, 0, 0, 0.591);
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.info .title {
+    font-size: large;
+    margin-bottom: 14px;
+}
+
+.info .about-chainal {
+    font-size: 10px;
+    opacity: 0.5;
+}
+
+button {
+    color: black;
+}

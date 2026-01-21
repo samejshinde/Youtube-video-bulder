@@ -1,0 +1,16 @@
+.box {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.box:hover {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("bg.jpg") no-repeat center / cover;
+    filter: blur(8px);
+    transform: scale(1.1);
+    /* prevents edge blur gaps */
+    z-index: -1;
+}
